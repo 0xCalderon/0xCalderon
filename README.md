@@ -2,7 +2,7 @@
 
 ### ⛓️ On-Chain Talent Researcher & Web3 Talent Advisor
 
-🌎 Advising Web3, DeFi & Infrastructure teams globally
+🌎 Talent Intelligence, Ecosystem Research & Advisory
 
 ⚡ Former 0x / Matcha • Nethermind • MetaMap
 

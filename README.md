@@ -6,7 +6,7 @@
 
 ⚡ Former 0x / Matcha • Nethermind • MetaMap
 
-🦀 Learning to Build on Solana
+🦀 Code-Vibing
 
 ---
 
@@ -19,6 +19,8 @@ My work focuses on identifying exceptional talent, mapping ecosystems, and helpi
 Having grown up in Venezuela, I witnessed firsthand how fragile traditional financial systems can be. That experience shaped my interest in blockchain and my belief in open, permissionless networks that create opportunities beyond geographic boundaries.
 
 Today, I operate at the intersection of talent, technology, and decentralized ecosystems.
+
+Still finding my way 
 
 ---
 

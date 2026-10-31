@@ -1,35 +1,20 @@
-# Hey, Gus here 👋
+# Hey, I’m Gus 👋
 
-### ⛓️ On-Chain Talent Researcher & Web3 Talent Advisor
+### Talent advisor · vibecoder · blockchain researcher
 
-🌎 Talent Intelligence, Ecosystem Research & Advisory
+I help frontier teams hire high-impact people, map hard-to-see talent markets, and build practical research tools.
 
-⚡ Former 0x / Matcha • Nethermind • MetaMap
+## What I work on
 
-🦀 Code-Vibing
+- **Talent intelligence & advisory** — technical search, market mapping, and GTM/leadership hiring
+- **Blockchain research** — ecosystem analysis across crypto, protocols, and on-chain markets
+- **Vibecoding** — lightweight tools, automations, and experiments for better research workflows
 
----
+## Background
 
-## About Me
+Previously: **0x / Matcha · Nethermind · MetaMap**  
+Based in Venezuela, working globally.
 
-I'm a Talent Intelligence and Recruitment professional with 9+ years of experience helping startups and growth-stage companies scale globally.
+## Find me
 
-My work focuses on identifying exceptional talent, mapping ecosystems, and helping Web3 organizations build the teams that drive innovation.
-
-Having grown up in Venezuela, I witnessed firsthand how fragile traditional financial systems can be. That experience shaped my interest in blockchain and my belief in open, permissionless networks that create opportunities beyond geographic boundaries.
-
-Today, I operate at the intersection of talent, technology, and decentralized ecosystems.
-
-Still finding my way 
-
----
-
-## Connect
-
-💼 LinkedIn
-https://www.linkedin.com/in/guscalder/
-
-🐦 X / Twitter
-https://x.com/0xCalderon
-
-Always happy to discuss Web3, talent strategy, ecosystem growth and emerging technologies.
+[LinkedIn](https://www.linkedin.com/in/guscalder/) · [X](https://x.com/0xCalderon)
